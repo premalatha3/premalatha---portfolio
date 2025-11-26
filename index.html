@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kodadhala Premalatha — Portfolio</title>
+  <meta name="description" content="Portfolio of Kodadhala Premalatha — AI/ML student" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#0b74d1;--bg:#f7f8fb;--card:#ffffff;--muted:#6b7280;font-family:Inter,system-ui,Arial}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:#0f172a;font-family:Inter,system-ui,Arial}
+    .container{max-width:980px;margin:28px auto;padding:22px}
+    .card{background:var(--card);border-radius:14px;box-shadow:0 6px 20px rgba(12,16,30,0.06);padding:26px}
+    header{display:flex;gap:18px;align-items:center}
+    .avatar{width:110px;height:110px;border-radius:12px;background:linear-gradient(135deg,#e6f0fb,#fff);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent)}
+    h1{font-size:22px;margin:0}
+    p.lead{color:var(--muted);margin:6px 0 0}
+    .grid{display:grid;grid-template-columns:1fr 360px;gap:18px;margin-top:18px}
+    @media(max-width:880px){.grid{grid-template-columns:1fr} .avatar{width:86px;height:86px}}
+    .section{margin-bottom:18px}
+    .section h2{font-size:14px;margin:0 0 8px;letter-spacing:0.6px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{background:#f1f5f9;padding:8px 10px;border-radius:999px;font-size:13px;color:#123}
+    ul.pl{padding-left:18px;margin:6px 0}
+    .skill-list{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+    .contact a{display:block;color:var(--accent);text-decoration:none;margin-bottom:6px}
+    .btn{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+    .meta{font-size:13px;color:var(--muted);margin-top:6px}
+    .certs li{margin-bottom:6px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <div class="avatar" aria-hidden>KP</div>
+        <div>
+          <h1>Kodadhala Premalatha</h1>
+          <div class="meta">AI / ML student — 3rd year | Malla Reddy University</div>
+          <p class="lead">Enthusiastic student with strong interest in Artificial Intelligence and Machine Learning. I apply data-driven techniques to create intelligent systems that solve real-world problems while continuously learning and improving my technical skills in AI and ML.</p>
+        </div>
+      </header>
+
+      <div class="grid">
+        <!-- Main column -->
+        <main>
+          <section class="section">
+            <h2>Skills</h2>
+            <div class="chips">
+              <span class="chip">Python</span>
+              <span class="chip">Machine Learning</span>
+              <span class="chip">Deep Learning</span>
+              <span class="chip">HTML / CSS / JavaScript</span>
+              <span class="chip">DBMS</span>
+              <span class="chip">C / Java</span>
+              <span class="chip">Data Visualization</span>
+              <span class="chip">Cryptographic Networking</span>
+              <span class="chip">Soft skills: Communication, Teamwork, Time Management</span>
+            </div>
+          </section>
+
+          <section class="section">
+            <h2>Projects (starter ideas added)</h2>
+            <ul class="pl">
+              <li><strong>1) Sentiment Analysis Web App</strong> — Python + Flask, model that classifies social media comments (includes live demo instructions).</li>
+              <li><strong>2) Student Performance Predictor</strong> — ML regression model using scikit-learn; shows feature importance and visualizations.</li>
+              <li><strong>3) Personal Portfolio Website</strong> — This site (HTML/CSS) deployed on Netlify/GitHub Pages.</li>
+            </ul>
+            <p class="meta">I can help you expand any of these into complete GitHub repositories with README, requirements.txt and simple deployment steps.</p>
+          </section>
+
+          <section class="section">
+            <h2>Education</h2>
+            <ul class="pl">
+              <li><strong>Bachelor of Computer Science (AI/ML)</strong> — Malla Reddy University, currently pursuing (3rd year). Expected graduation: 2027.</li>
+              <li><strong>Intermediate (BIPC)</strong> — Pragathi Junior College, Nalgonda — Completed 2023 — 8.67 CGPA.</li>
+              <li><strong>SSC</strong> — AVM E-Techno School, Nakrekal — Completed 2021 — Grade: 10 GPA.</li>
+            </ul>
+          </section>
+
+          <section class="section">
+            <h2>Certifications</h2>
+            <ul class="certs pl">
+              <li>Power BI in Python — Infosys Springboard</li>
+              <li>Generative AI certification — Oracle University</li>
+              <li>Cybersecurity Training — SIFS (Shelock Institute of Forensic Science)</li>
+              <li>Tata GenAI Powered Data Analytics Simulation — Forage</li>
+            </ul>
+          </section>
+
+          <section class="section">
+            <h2>Achievements & Activities</h2>
+            <ul class="pl">
+              <li>Participated in "Go Green" environment initiative.</li>
+              <li>Secured 1st Prize in Kabaddi at school level.</li>
+              <li>Participated in Haritha Haram plantation drive.</li>
+              <li>Selected for National Cadet Corps (NCC) enrollment program.</li>
+            </ul>
+          </section>
+
+        </main>
+
+        <!-- Side column -->
+        <aside>
+          <section class="section contact">
+            <h2>Contact</h2>
+            <a href="tel:+919550319534">Phone: +91 95503 19534</a>
+            <a href="mailto:premalathakodadhala@gmail.com">premalathakodadhala@gmail.com</a>
+            <div class="meta">Location: Nalgonda, Telangana, India</div>
+            <div style="margin-top:10px">
+              <strong>GitHub:</strong>
+              <div class="meta"><a href="https://github.com/premalatha123" target="_blank">https://github.com/premalatha123</a></div>
+              <a class="btn" href="https://github.com/premalatha123" target="_blank">View GitHub</a>
+            </div>
+          </section>
+
+          <section class="section">
+            <h2>Languages</h2>
+            <ul class="pl">
+              <li>English — Professional proficiency</li>
+              <li>Telugu — Bilingual proficiency</li>
+              <li>Hindi — Limited working proficiency</li>
+            </ul>
+          </section>
+
+          <section class="section">
+            <h2>Resume</h2>
+            <p class="meta">Download a PDF resume or contact me to request it.</p>
+            <a class="btn" href="mailto:premalathakodadhala@gmail.com?subject=Request%20for%20Resume">Request Resume</a>
+          </section>
+        </aside>
+      </div>
+
+      <footer>
+        Built with ❤ • Kodadhala Premalatha • Email: premalathakodadhala@gmail.com
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // Small script: open mailto on click of request resume link if needed
+    document.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.addEventListener('click',e=>{}));
+  </script>
+</body>
+</html>
